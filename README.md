@@ -6,12 +6,12 @@
 <h1 align="center">Hi, I'm Sera 👋</h1>
 <h3 align="center">AI/ML Researcher & Data Science Analyst | Healthcare Innovation and Analytics | R&D Data Engineering</h3>
 
-<p align="center">
+<!--<p align="center">
   <a href="https://www.linkedin.com/in/sera-singha-roy-b89120123"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
-  <!--<a href="https://github.com/yourgithub"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
+  <a href="https://github.com/yourgithub"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
   <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white"/></a>-->
-</p>
+  <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white"/></a>
+</p> -->
 
 ---
 
